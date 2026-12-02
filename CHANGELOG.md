@@ -4,6 +4,10 @@
 Guide: https://keepachangelog.com/en/1.0.0/
 -->
 
+## Unreleased
+
+- [Breaking] Raised the minimum supported iOS version to 15.0.
+
 ## 2.37.0-rc.1
 
 - [Core] Update dependencies.

@@ -10,7 +10,7 @@ let mapboxCommonSDKVersion: Version = "24.38.0-SNAPSHOT-12-02--10-14.git-6ca5208
 let package = Package(
     name: "MapboxSearch",
     defaultLocalization: "en",
-    platforms: [.iOS(.v12), .macOS(.v10_15)],
+    platforms: [.iOS(.v15), .macOS(.v10_15)],
     products: [
         // Products define the executables and libraries a package produces, and make them visible to other packages.
         .library(
