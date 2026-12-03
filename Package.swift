@@ -4,8 +4,8 @@
 import PackageDescription
 import Foundation
 
-let coreSearchVersion: Version = "2.38.0-SNAPSHOT-12-02--10-14.git-6ca5208"
-let mapboxCommonSDKVersion: Version = "24.38.0-SNAPSHOT-12-02--10-14.git-6ca5208"
+let coreSearchVersion: Version = "2.38.0-SNAPSHOT-12-03--08-42.git-1f4f2d5"
+let mapboxCommonSDKVersion: Version = "24.38.0-SNAPSHOT-12-03--08-42.git-1f4f2d5"
 
 let package = Package(
     name: "MapboxSearch",
