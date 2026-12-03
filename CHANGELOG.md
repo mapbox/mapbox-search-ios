@@ -4,6 +4,12 @@
 Guide: https://keepachangelog.com/en/1.0.0/
 -->
 
+## 2.35.4
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.35.4
+**MapboxSearch**: v2.35.4
+
 ## 2.35.3
 
 - [Core] Update dependencies.
