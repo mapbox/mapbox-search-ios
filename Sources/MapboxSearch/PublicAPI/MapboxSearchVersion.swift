@@ -1,2 +1,2 @@
 /// Mapbox Search SDK version variable
-public let mapboxSearchSDKVersion = "2.38.0-SNAPSHOT-12-02--10-14.git-6ca5208"
+public let mapboxSearchSDKVersion = "2.38.0-SNAPSHOT-12-03--08-42.git-1f4f2d5"
