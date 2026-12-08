@@ -4,6 +4,144 @@
 Guide: https://keepachangelog.com/en/1.0.0/
 -->
 
+## 2.37.0-rc.2
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.37.0-rc.2
+**MapboxSearch**: v2.37.0-rc.2
+
+## 2.37.0-rc.1
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.37.0-rc.1
+**MapboxSearch**: v2.37.0-rc.1
+
+## 2.36.1
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.36.1
+**MapboxSearch**: v2.36.1
+
+## 2.36.0
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.36.0
+**MapboxSearch**: v2.36.0
+
+## 2.36.0-rc.1
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.36.0-rc.1
+**MapboxSearch**: v2.36.0-rc.1
+
+## 2.35.4
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.35.4
+**MapboxSearch**: v2.35.4
+
+## 2.35.3
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.35.3
+**MapboxSearch**: v2.35.3
+
+## 2.35.2
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.35.2
+**MapboxSearch**: v2.35.2
+
+## 2.35.1
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.35.1
+**MapboxSearch**: v2.35.1
+
+## 2.35.0
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.35.0
+**MapboxSearch**: v2.35.0
+
+## 2.35.0-rc.1
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.35.0-rc.1
+**MapboxSearch**: v2.35.0-rc.1
+
+### Breaking changes
+
+- [Core] CocoaPods distribution of `MapboxSearch` and `MapboxSearchUI` is no longer supported. New versions are available through Swift Package Manager; previously released versions remain available on CocoaPods.
+
+## 2.34.4
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.34.4
+**MapboxSearch**: v2.34.4
+
+## 2.34.3
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.34.3
+**MapboxSearch**: v2.34.3
+
+## 2.34.2
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.34.2
+**MapboxSearch**: v2.34.2
+
+### Breaking changes
+
+- [Core] CocoaPods distribution of `MapboxSearch` and `MapboxSearchUI` is no longer supported. New versions are available through Swift Package Manager; previously released versions remain available on CocoaPods.
+
+## 2.34.1
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.34.1
+**MapboxSearch**: v2.34.1
+
+## 2.34.0-rc.1
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.34.0-rc.1
+**MapboxSearch**: v2.34.0-rc.1
+
+## 2.33.3
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.33.3
+**MapboxSearch**: v2.33.3
+
+## 2.33.2
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.33.2
+**MapboxSearch**: v2.33.2
+
+### Breaking changes
+
+- [Core] CocoaPods distribution of `MapboxSearch` and `MapboxSearchUI` is no longer supported. New versions are available through Swift Package Manager; previously released versions remain available on CocoaPods.
+
+## 2.33.1
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.33.1
+**MapboxSearch**: v2.33.1
+
+## 2.33.0
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.33.0
+**MapboxSearch**: v2.33.0
+
+## 2.33.0-rc.1
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.33.0-rc.1
+**MapboxSearch**: v2.33.0-rc.1
+
 ## 2.32.6
 
 - [Core] Update dependencies.
