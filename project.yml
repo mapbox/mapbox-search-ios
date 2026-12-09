@@ -9,10 +9,10 @@ options:
 packages:
   MapboxCommon:
     url: "https://github.com/mapbox/mapbox-common-ios.git"
-    exactVersion: 24.38.0-SNAPSHOT-12-09--01-23.git-1f5c61f
+    exactVersion: 24.38.0-SNAPSHOT-12-09--09-43.git-97babe7
   MapboxCoreSearch:
     url: "https://github.com/mapbox/mapbox-core-search-ios.git"
-    exactVersion: 2.38.0-SNAPSHOT-12-09--01-23.git-1f5c61f
+    exactVersion: 2.38.0-SNAPSHOT-12-09--09-43.git-97babe7
 
 targets:
   MapboxSearch:
