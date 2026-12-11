@@ -4,6 +4,42 @@
 Guide: https://keepachangelog.com/en/1.0.0/
 -->
 
+## 2.37.0
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.37.0
+**MapboxSearch**: v2.37.0
+
+## 2.37.0-rc.2
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.37.0-rc.2
+**MapboxSearch**: v2.37.0-rc.2
+
+## 2.37.0-rc.1
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.37.0-rc.1
+**MapboxSearch**: v2.37.0-rc.1
+
+## 2.36.1
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.36.1
+**MapboxSearch**: v2.36.1
+
+## 2.36.0
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.36.0
+**MapboxSearch**: v2.36.0
+
+## 2.36.0-rc.1
+
+- [Core] Update dependencies.
+**MapboxCommon**: v24.36.0-rc.1
+**MapboxSearch**: v2.36.0-rc.1
+
 ## 2.35.5
 
 - [Core] Update dependencies.
