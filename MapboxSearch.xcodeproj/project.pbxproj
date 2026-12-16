@@ -2183,7 +2183,7 @@
 			repositoryURL = "https://github.com/mapbox/mapbox-maps-ios-binary.git";
 			requirement = {
 				kind = exactVersion;
-				version = 11.39.0-SNAPSHOT-12-16--01-23.git-178159d;
+				version = 11.39.0-SNAPSHOT-12-16--12-21.git-835a2f3;
 			};
 		};
 		043339CB2C61295D001650FA /* XCRemoteSwiftPackageReference "atlantis" */ = {
@@ -2207,7 +2207,7 @@
 			repositoryURL = "https://github.com/mapbox/mapbox-common-ios";
 			requirement = {
 				kind = exactVersion;
-				version = 24.39.0-SNAPSHOT-12-16--01-23.git-178159d;
+				version = 24.39.0-SNAPSHOT-12-16--12-21.git-835a2f3;
 			};
 		};
 		F9C5573E2670CB0400BE8B94 /* XCRemoteSwiftPackageReference "CwlPreconditionTesting" */ = {
