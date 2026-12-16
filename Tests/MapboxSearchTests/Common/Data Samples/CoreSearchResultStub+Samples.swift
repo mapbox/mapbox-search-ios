@@ -137,7 +137,8 @@ extension CoreSearchResultStub {
                 name: "poi-country",
                 countryCode: nil,
                 countryCodeAlpha3: nil
-            )
+            ),
+            block: nil
         )
         let result = CoreSearchResultStub(
             id: UUID().uuidString,
@@ -187,7 +188,8 @@ extension CoreSearchResultStub {
                 name: "pizza-country",
                 countryCode: nil,
                 countryCodeAlpha3: nil
-            )
+            ),
+            block: nil
         )
         let result = CoreSearchResultStub(
             id: UUID().uuidString,
@@ -222,7 +224,8 @@ extension CoreSearchResultStub {
                 name: "history-country",
                 countryCode: nil,
                 countryCodeAlpha3: nil
-            )
+            ),
+            block: nil
         )
         let result = CoreSearchResultStub(
             id: UUID().uuidString,
