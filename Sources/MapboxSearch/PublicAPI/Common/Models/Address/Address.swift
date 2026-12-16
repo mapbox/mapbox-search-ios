@@ -113,7 +113,8 @@ extension Address {
             place: place,
             district: district,
             region: searchAddressRegion?.toCore(),
-            country: searchAddressCountry?.toCore()
+            country: searchAddressCountry?.toCore(),
+            block: nil
         )
     }
 }

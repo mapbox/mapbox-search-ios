@@ -100,7 +100,8 @@ class AddressFormatterTests: XCTestCase {
             place: "",
             district: "",
             region: nil,
-            country: nil
+            country: nil,
+            block: nil
         )
         let address = Address(coreAddress: coreAddress)
 
