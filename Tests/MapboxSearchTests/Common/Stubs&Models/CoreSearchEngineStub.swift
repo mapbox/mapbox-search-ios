@@ -71,8 +71,6 @@ extension CoreSearchEngineStub: CoreSearchEngineProtocol {
             "endpoint": "https://api.mapbox.com/search/v1/",
             "event": "search.feedback",
             "language": ["\(result?.languages.first ?? "none")"],
-            "lat": 53.92068293258732,
-            "lng": 27.587735185708915,
             "proximity":
                 [\(request.options.proximity?.value.longitude ?? -1),
                  \(request.options.proximity?.value.latitude ?? -1)],

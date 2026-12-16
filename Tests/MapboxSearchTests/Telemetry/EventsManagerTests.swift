@@ -1,3 +1,4 @@
+import CoreLocation
 import MapboxCommon_Private
 @testable import MapboxSearch
 import XCTest
@@ -44,5 +45,23 @@ final class EventsManagerTests: XCTestCase {
         eventsManager.sendEvent(.feedback, attributes: attributes, autoFlush: false)
         let sentEvent2 = eventsService.events[1]
         XCTAssertEqual(sentEvent2.priority, .queued)
+    }
+
+    func testFeedbackAttributesOmitLocation() throws {
+        let feedbackManager = FeedbackManager(eventsManager: eventsManager)
+        let event = FeedbackEvent(userRecord: IndexableRecordStub(), reason: "test", text: nil)
+        event.viewPort = CoreBoundingBox(
+            min: CLLocationCoordinate2D(latitude: 37.76, longitude: -122.45),
+            max: CLLocationCoordinate2D(latitude: 37.80, longitude: -122.39)
+        )
+
+        let template: [String: Any] = ["lat": 37.78, "lng": -122.42, "mapCenterLat": 37.78, "mapCenterLng": -122.42]
+
+        let attributes = try feedbackManager.buildFeedbackAttributes(template, event: event)
+
+        for key in ["lat", "lng", "mapCenterLat", "mapCenterLng", "mapCenterLatitude", "mapCenterLongitude"] {
+            XCTAssertNil(attributes[key], "Unexpected key \(key)")
+        }
+        XCTAssertNotNil(attributes["mapZoom"])
     }
 }
