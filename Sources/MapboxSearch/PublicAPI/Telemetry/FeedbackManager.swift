@@ -119,8 +119,11 @@ public class FeedbackManager {
         return searchResultsJSON
     }
 
+    /// Older Search Native SDK templates carry the device location and the map center.
+    private static let locationTemplateKeys: Set<String> = ["lat", "lng", "mapCenterLat", "mapCenterLng"]
+
     func buildFeedbackAttributes(_ template: [String: Any], event: FeedbackEvent) throws -> [String: Any] {
-        var attributes = template
+        var attributes = template.filter { !Self.locationTemplateKeys.contains($0.key) }
 
         switch event.type {
         case .missingResult(let response):
@@ -151,8 +154,6 @@ public class FeedbackManager {
 
         if let viewport = event.viewPort {
             attributes["mapZoom"] = viewport.mapZoom()
-            attributes["mapCenterLatitude"] = (viewport.max.latitude + viewport.min.latitude) / 2.0
-            attributes["mapCenterLongitude"] = (viewport.max.longitude + viewport.min.longitude) / 2.0
         }
 
         // v2.1
