@@ -194,6 +194,26 @@ class SearchOptionsTests: XCTestCase {
         XCTAssertEqual(fromCoreSearchOptions.attributeSets, searchOptions.attributeSets)
     }
 
+    func testSearchBoxLimitIsTenForSuggestions() {
+        XCTAssertEqual(options(limit: 25).toCore(apiType: .searchBox).limit, 10)
+    }
+
+    func testSearchBoxLimitIsTwentyFiveForCategorySearch() {
+        XCTAssertEqual(options(limit: 25).toCore(apiType: .searchBox, isCategorySearch: true).limit, 25)
+        XCTAssertEqual(options(limit: 50).toCore(apiType: .searchBox, isCategorySearch: true).limit, 25)
+        XCTAssertEqual(options(limit: 15).toCore(apiType: .searchBox, isCategorySearch: true).limit, 15)
+    }
+
+    func testGeocodingLimitIsTenForCategorySearch() {
+        XCTAssertEqual(options(limit: 25).toCore(apiType: .geocoding, isCategorySearch: true).limit, 10)
+    }
+
+    private func options(limit: Int) -> SearchOptions {
+        var options = SearchOptions()
+        options.limit = limit
+        return options
+    }
+
     func testSearchOptionsBoundingBoxAndViewportConversionForSearchBoxAPI() {
         let coreOptions = SearchOptions.sample1.toCore(apiType: .searchBox)
 

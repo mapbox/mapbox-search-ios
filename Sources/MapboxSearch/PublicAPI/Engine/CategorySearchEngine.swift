@@ -42,7 +42,7 @@ public class CategorySearchEngine: AbstractSearchEngine {
         userActivityReporter.reportActivity(forComponent: "search-engine-category-search")
 
         let options = options?.merged(defaultSearchOptions) ?? defaultSearchOptions
-        let coreOptions = options.toCore(apiType: engineApi)
+        let coreOptions = options.toCore(apiType: engineApi, isCategorySearch: true)
         engine.search(
             forQuery: "",
             categories: categoryNames,

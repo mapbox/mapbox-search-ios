@@ -19,6 +19,8 @@ public struct SearchOptions {
     /// Specify the maximum number of results to return.
     ///
     /// Geocoding API supports 10 results as a maximum.
+    /// Search-box API supports 25 results as a maximum for category search (``CategorySearchEngine``, ``Discover``)
+    /// and 10 for other requests.
     /// The Single-Box Search (aka SBS) have very high limits.
     public var limit: Int?
 
@@ -359,8 +361,10 @@ public struct SearchOptions {
         )
     }
 
-    func toCore(apiType: CoreSearchEngine.ApiType) -> CoreSearchOptions {
-        validateSupportedOptions(apiType: apiType).toCore()
+    /// - Parameter isCategorySearch: The options are for a category search, which the search-box API answers
+    ///   with up to 25 results rather than 10.
+    func toCore(apiType: CoreSearchEngine.ApiType, isCategorySearch: Bool = false) -> CoreSearchOptions {
+        validateSupportedOptions(apiType: apiType, isCategorySearch: isCategorySearch).toCore()
     }
 
     func toCore() -> CoreSearchOptions {
@@ -406,9 +410,12 @@ public struct SearchOptions {
 
     // swiftlint:disable cyclomatic_complexity
     /// Build new instance, validating each field over endpoint specification.
-    /// - Parameter apiType: actual SearchEngine endpoint
+    /// - Parameters:
+    ///   - apiType: actual SearchEngine endpoint
+    ///   - isCategorySearch: The options are for a category search, which the search-box API answers with up to
+    ///     25 results rather than 10.
     /// - Returns: New instance with valid fields
-    func validateSupportedOptions(apiType: CoreSearchEngine.ApiType) -> SearchOptions {
+    func validateSupportedOptions(apiType: CoreSearchEngine.ApiType, isCategorySearch: Bool = false) -> SearchOptions {
         var validSearchOptions = self
         let info: (String) -> Void = { _Logger.searchSDK.info($0) }
 
@@ -474,7 +481,8 @@ public struct SearchOptions {
             }
 
         case .searchBox:
-            let topLimit = 10
+            // The /category endpoint accepts a limit of 1 to 25; /suggest and /forward accept 1 to 10.
+            let topLimit = isCategorySearch ? 25 : 10
 
             validSearchOptions.limit = limit.map { min($0, topLimit) }
             if validSearchOptions.limit != limit {
