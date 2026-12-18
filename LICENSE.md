@@ -1,6 +1,6 @@
 ## License
 
-Mapbox Search for iOS version 2.39.0-SNAPSHOT-12-18--01-24.git-f1c15dc
+Mapbox Search for iOS version 2.39.0-SNAPSHOT-12-18--09-02.git-7fa17fc
 Mapbox Search iOS SDK
 
 Copyright © 2021 - 2026 Mapbox, Inc. All rights reserved.
