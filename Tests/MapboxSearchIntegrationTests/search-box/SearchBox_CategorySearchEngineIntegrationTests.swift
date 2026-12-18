@@ -39,6 +39,21 @@ final class SearchBox_CategorySearchEngineIntegrationTests: MockServerIntegratio
         wait(for: [expectation], timeout: 10)
     }
 
+    func testCategorySearchRequestsUpToTwentyFiveResults() throws {
+        try server.setResponse(.categoryCafe)
+        var options = SearchOptions()
+        options.limit = 25
+
+        let expectation = XCTestExpectation(description: "Expecting results")
+        searchEngine.search(categoryName: "cafe", options: options) { _ in
+            expectation.fulfill()
+        }
+        wait(for: [expectation], timeout: 10)
+
+        let queryParams = try XCTUnwrap(server.passedRequests.last).queryParams
+        XCTAssertEqual(queryParams.first { $0.0 == "limit" }?.1, "25")
+    }
+
     private func checkCategorySearchResults(
         _ result: Result<[SearchResult], SearchError>,
         expectation: XCTestExpectation

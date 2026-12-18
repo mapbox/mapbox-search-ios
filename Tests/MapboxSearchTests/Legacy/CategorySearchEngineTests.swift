@@ -71,6 +71,20 @@ class CategorySearchEngineTests: XCTestCase {
         XCTAssertEqual(results.map(\.id), expectedResults.map(\.id))
     }
 
+    func testCategorySearchPassesSearchBoxLimitUpToTwentyFive() throws {
+        let engine = try engine
+        engine.searchResponse = CoreSearchResponseStub.successSample(results: [])
+        var options = SearchOptions()
+        options.limit = 25
+
+        let expectation = XCTestExpectation(description: "Expecting results")
+        categorySearchEngine.search(categoryName: "ATM", options: options) { _ in
+            expectation.fulfill()
+        }
+        wait(for: [expectation], timeout: timeout)
+        XCTAssertEqual(engine.searchOptions?.limit, 25)
+    }
+
     func testErrorSearch() throws {
         let engine = try engine
         let response = CoreSearchResponseStub.failureSample

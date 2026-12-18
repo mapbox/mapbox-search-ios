@@ -4,6 +4,13 @@
 Guide: https://keepachangelog.com/en/1.0.0/
 -->
 
+## Unreleased
+
+- [Core] Fix `CategorySearchEngine` and `Discover` returning at most 10 results from the search-box API.
+  `SearchOptions` validation capped every search-box request at a limit of 10, while the `/category`
+  endpoint accepts up to 25. Category searches now pass a limit of up to 25; other search-box requests
+  keep the cap of 10.
+
 ## 2.38.0-rc.1
 
 - [Core] Update dependencies.
