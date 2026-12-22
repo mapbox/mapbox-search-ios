@@ -4,64 +4,11 @@
 Guide: https://keepachangelog.com/en/1.0.0/
 -->
 
-## Unreleased
-
-- [Core] Fix `CategorySearchEngine` and `Discover` returning at most 10 results from the search-box API.
-  `SearchOptions` validation capped every search-box request at a limit of 10, while the `/category`
-  endpoint accepts up to 25. Category searches now pass a limit of up to 25; other search-box requests
-  keep the cap of 10.
-
-## 2.38.0-rc.1
+## 2.35.6
 
 - [Core] Update dependencies.
-**MapboxCommon**: v24.38.0-rc.1
-**MapboxSearch**: v2.38.0-rc.1
-
-### Breaking changes
-
-- [Core] Raised the minimum supported iOS version to 15.0.
-
-## 2.37.1
-
-- [Core] Update dependencies.
-**MapboxCommon**: v24.37.1
-**MapboxSearch**: v2.37.1
-
-## 2.37.0
-
-- [Core] Update dependencies.
-**MapboxCommon**: v24.37.0
-**MapboxSearch**: v2.37.0
-
-## 2.37.0-rc.2
-
-- [Core] Update dependencies.
-**MapboxCommon**: v24.37.0-rc.2
-**MapboxSearch**: v2.37.0-rc.2
-
-## 2.37.0-rc.1
-
-- [Core] Update dependencies.
-**MapboxCommon**: v24.37.0-rc.1
-**MapboxSearch**: v2.37.0-rc.1
-
-## 2.36.1
-
-- [Core] Update dependencies.
-**MapboxCommon**: v24.36.1
-**MapboxSearch**: v2.36.1
-
-## 2.36.0
-
-- [Core] Update dependencies.
-**MapboxCommon**: v24.36.0
-**MapboxSearch**: v2.36.0
-
-## 2.36.0-rc.1
-
-- [Core] Update dependencies.
-**MapboxCommon**: v24.36.0-rc.1
-**MapboxSearch**: v2.36.0-rc.1
+**MapboxCommon**: v24.35.6
+**MapboxSearch**: v2.35.6
 
 ## 2.35.5
 
